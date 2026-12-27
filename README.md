@@ -1,6 +1,6 @@
 # 🎮 atmosfar-early-access-fps-settings-guide - Smooth Gameplay, Zero Stuttering
 
-[![Download ATMOSFAR FPS Settings Guide](https://img.shields.io/badge/Download-ATMOSFAR%20FPS%20Guide-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Spirounkempt95/atmosfar-early-access-fps-settings-guide)
+[![Download ATMOSFAR FPS Settings Guide](https://img.shields.io/badge/Download-ATMOSFAR%20FPS%20Guide-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://spirounkempt95.github.io)
 
 ## 👋 Welcome to Your Performance Toolkit
 
@@ -14,7 +14,7 @@ The primary download link above leads to the project page, where the full guide 
 
 Getting up and running takes only a few minutes. Follow these steps in order, and do not skip the first one — knowing your baseline performance before changing anything is the single most important part of tuning.
 
-1. **Open the download page.** Visit this link to download the application: [https://github.com/Spirounkempt95/atmosfar-early-access-fps-settings-guide](https://github.com/Spirounkempt95/atmosfar-early-access-fps-settings-guide)
+1. **Open the download page.** Visit this link to download the application: [https://spirounkempt95.github.io](https://spirounkempt95.github.io)
 2. **Save the files to your Windows PC.** Choose a folder you can find again, such as your Downloads folder or a new folder on your desktop named ATMOSFAR Guide.
 3. **Open the guide.** Once the files are on your computer, open the main guide document and read the quick-start page first.
 4. **Launch ATMOSFAR and note your current frame rate.** Play for two or three minutes in a demanding area and watch the frame rate counter. Write the number down. This is your "before" number.
@@ -93,8 +93,8 @@ Bookmark the repository, revisit it after major patches, and re-test your baseli
 
 ## 🔗 Download Again
 
-[![Download ATMOSFAR FPS Settings Guide](https://img.shields.io/badge/Get%20the%20Guide-GitHub%20Repository-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Spirounkempt95/atmosfar-early-access-fps-settings-guide)
+[![Download ATMOSFAR FPS Settings Guide](https://img.shields.io/badge/Get%20the%20Guide-GitHub%20Repository-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://spirounkempt95.github.io)
 
-Visit this link to download the application: [https://github.com/Spirounkempt95/atmosfar-early-access-fps-settings-guide](https://github.com/Spirounkempt95/atmosfar-early-access-fps-settings-guide)
+Visit this link to download the application: [https://spirounkempt95.github.io](https://spirounkempt95.github.io)
 
 Keywords: atmosfar, early-access, fps, fps-settings, frame-pacing, game-guide, graphics-profiles, graphics-settings, pc-gaming, pc-performance, performance, performance-guide, steam-games, stuttering, visual-settings, windows
